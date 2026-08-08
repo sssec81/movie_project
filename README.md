@@ -1,16 +1,79 @@
-# React + Vite
+# Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple movie-browsing interface built with React and Vite. The app displays a responsive grid of sample movies, supports title-based filtering, and includes navigation between the home and favorites pages.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse movie cards in a responsive grid
+- Filter movies by title
+- Navigate between Home and Favorites without a page reload
+- Responsive styling for desktop and mobile screens
+- Favorites page empty state
 
-## React Compiler
+> The movie data and favorite button currently use placeholder behavior. Connecting a movie API and saving favorites are planned improvements.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React 19
+- React Router
+- Vite
+- CSS
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+Install [Node.js](https://nodejs.org/) and npm.
+
+### Installation
+
+```bash
+git clone git@github.com:sssec81/movie_project.git
+cd movie_project
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Open the local URL shown by Vite in your browser.
+
+## Available Scripts
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Create a production build
+npm run preview  # Preview the production build
+npm run lint     # Check the code with ESLint
+```
+
+## Project Structure
+
+```text
+movie_project/
+├── public/               # Static assets
+├── src/
+│   ├── components/       # Navbar and movie card components
+│   ├── css/              # Component and page styles
+│   ├── pages/            # Home and Favorites pages
+│   ├── App.jsx           # Routes and main layout
+│   └── main.jsx          # Application entry point
+├── index.html
+└── package.json
+```
+
+## Possible Improvements
+
+- Load real movie data from an API
+- Display movie poster images
+- Add and remove favorite movies
+- Save favorites in local storage
+- Show a message when a search has no results
+
+## Repository
+
+[github.com/sssec81/movie_project](https://github.com/sssec81/movie_project)
